@@ -35,3 +35,5 @@ Here is the required documentation for the google API key - https://developers.g
   * It uses a single sprite with all required images, hence eliminates the need to load images from the service provider’s CDN.
 
   * It's compatible with all WordPress Themes.
+
+### How to get Facebook Access Token
