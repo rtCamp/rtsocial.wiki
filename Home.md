@@ -37,3 +37,20 @@ Here is the required documentation for the google API key - https://developers.g
   * It's compatible with all WordPress Themes.
 
 ### How to get Facebook Access Token
+Facebook APP access token is a string that is used to identify applications and can be applied by the application to make graph API calls. Getting a token for Facebook app is absolutely free. All you need to do here is open Graph API Explorer and follow these easy steps:
+
+1. Go to Facebook Developer account: https://developers.facebook.com/apps
+![Picture 1](https://user-images.githubusercontent.com/5962216/156354970-998d485a-10c1-4f46-ac36-a648ac3787d4.png)
+
+2. Press Create App
+3. Select a suitable app category as per your need. For example, we are selecting None here. And press Next
+![Picture 2](https://user-images.githubusercontent.com/5962216/156355231-6690d9d7-56a6-405b-a90c-6e03706c7461.png)
+
+4. Add app name and email address and press Create app button.
+![Picture 3](https://user-images.githubusercontent.com/5962216/156355317-899b11a4-de95-48c0-82e0-d6ee7ded4771.png)
+
+5. Go to https://developers.facebook.com/tools/explorer and replace Graph API Explorer with the app you’ve created and select App Token option from the User or Page dropdown box as shown in the following screenshot.
+![Picture 4](https://user-images.githubusercontent.com/5962216/156355505-8fc0ba16-a74b-4336-9c7b-7e6a8fde5636.png)
+
+
+Once this is done, you will get the App Access Token.
